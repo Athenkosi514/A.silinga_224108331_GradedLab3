@@ -1,0 +1,10 @@
+
+body{
+font-family: Arial, sans-serif;
+margin: 20px;
+}
+
+#words span{
+text-decoration: underline;
+margin-right:6px;
+}
